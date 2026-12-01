@@ -147,5 +147,24 @@
       "Strategy Matters (Books about business strategy)"
     ],
     "img": "/img/resources/podcasts/not-boring-with-packy-mccormick.webp"
+  },
+  {
+    "show": "Acquired",
+    "title": "Google Series",
+    "url": "https://www.acquired.fm/episodes/google",
+    "ideas": [
+      "Volver a [[Podcasts]]",
+      "## Part I",
+      "- Constraints bring out the best.",
+      "- Be aggressive: don't wait for people to come ask you for your product, put the product in their faces.",
+      "- Keep your secrets.",
+      "- Have the best in their fields.",
+      "## Part II",
+      "- YouTube: incentivize the people creating on your platform.",
+      "- Pay for distribution.",
+      "- Defaults are powerful.",
+      "- Intelligent people want hard problems.",
+      "- Buy talent."
+    ]
   }
 ]

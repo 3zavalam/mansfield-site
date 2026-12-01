@@ -34,7 +34,7 @@
   {
     "title": "Around the World in 80 Days",
     "author": "Jules Verne",
-    "status": "reading"
+    "status": "read"
   },
   {
     "title": "Berkshire Hathaway Letters to Shareholders",
@@ -54,13 +54,28 @@
     "status": "read"
   },
   {
+    "title": "Diario de un soldado de Napoleón",
+    "author": "Jakob Walter",
+    "status": "read"
+  },
+  {
     "title": "El Banquete",
     "author": "Platón",
     "status": "read"
   },
   {
+    "title": "El juego interior del tenis",
+    "author": "W. Timothy Gallwey",
+    "status": "read"
+  },
+  {
     "title": "El Poder De La Disciplina",
     "author": "Raimon Samsó",
+    "status": "read"
+  },
+  {
+    "title": "Eleven Rings",
+    "author": "Phil Jackson",
     "status": "read"
   },
   {
@@ -86,6 +101,11 @@
     "note": "Titles matter, and so does knowing who you're talking to."
   },
   {
+    "title": "Ghost in the Wires",
+    "author": "Kevin Mitnick",
+    "status": "read"
+  },
+  {
     "title": "Goal - The Ball Doesn't Go In By Chance",
     "author": "Ferran Soriano",
     "status": "read",
@@ -100,11 +120,6 @@
     "title": "How to Lie With Statistics",
     "author": "Darrell Huff",
     "status": "read"
-  },
-  {
-    "title": "Hyperfocus",
-    "author": "Chris Bailey",
-    "status": "paused"
   },
   {
     "title": "La paciente silenciosa",
@@ -124,8 +139,18 @@
     "note": "Choose the rigth metric"
   },
   {
+    "title": "Mathletics",
+    "author": "Wayne Winston",
+    "status": "read"
+  },
+  {
     "title": "Million Dollar Weekend",
     "author": "Noah Kagan",
+    "status": "read"
+  },
+  {
+    "title": "No Death, No Fear",
+    "author": "Thich Nhat Hanh",
     "status": "read"
   },
   {
@@ -133,8 +158,28 @@
     "status": "read"
   },
   {
+    "title": "On Writing Well",
+    "author": "William Zinsser",
+    "status": "next"
+  },
+  {
+    "title": "Open",
+    "author": "Andre Agassi",
+    "status": "read"
+  },
+  {
     "title": "Política Para Amador",
     "author": "Fernando Savater",
+    "status": "read"
+  },
+  {
+    "title": "Robogenesis",
+    "author": "Daniel H. Wilson",
+    "status": "read"
+  },
+  {
+    "title": "Robopocalypse",
+    "author": "Daniel H. Wilson",
     "status": "read"
   },
   {
@@ -148,10 +193,30 @@
     "status": "paused"
   },
   {
+    "title": "Secrets of the Millionaire Mind",
+    "author": "T. Harv Eker",
+    "status": "reading"
+  },
+  {
     "title": "Seeking Wisdom - From Darwin to Munger",
     "author": "Peter Bevelin",
     "status": "read",
     "note": "Building a latticework of mental models."
+  },
+  {
+    "title": "She Comes First",
+    "author": "Ian Kerner",
+    "status": "next"
+  },
+  {
+    "title": "Shoe Dog",
+    "author": "Phil Knight",
+    "status": "read"
+  },
+  {
+    "title": "Slaughterhouse-Five (The Graphic Novel)",
+    "author": "Kurt Vonnegut",
+    "status": "read"
   },
   {
     "title": "Soccermatics",
@@ -164,9 +229,24 @@
     "status": "read"
   },
   {
+    "title": "Tennis Origins and Mysteries",
+    "author": "Malcolm D. Whitman",
+    "status": "read"
+  },
+  {
     "title": "The 4-Hour Workweek",
     "author": "Tim Ferriss",
     "status": "next"
+  },
+  {
+    "title": "The 80-20 Principle",
+    "author": "Richard Koch",
+    "status": "read"
+  },
+  {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "status": "read"
   },
   {
     "title": "The Ball Is Round",
@@ -196,8 +276,28 @@
     "note": "You can find inspiration and solutions anywhere; trust your own ideas."
   },
   {
+    "title": "The Concise 33 Strategies of War",
+    "author": "Robert Greene",
+    "status": "reading"
+  },
+  {
+    "title": "The Creative Act - A Way of Being",
+    "author": "Rick Rubin",
+    "status": "read"
+  },
+  {
+    "title": "The Daily Stoic",
+    "author": "Ryan Holiday",
+    "status": "paused"
+  },
+  {
     "title": "The Data Detective",
     "author": "Tim Harford",
+    "status": "read"
+  },
+  {
+    "title": "The Expected Goals Philosophy",
+    "author": "James Tippett",
     "status": "read"
   },
   {
@@ -231,9 +331,15 @@
     "status": "read"
   },
   {
+    "title": "The Mixer",
+    "author": "Michael Cox",
+    "status": "read",
+    "note": "Fun fact"
+  },
+  {
     "title": "The Personal MBA",
     "author": "Josh Kaufman",
-    "status": "reading",
+    "status": "paused",
     "note": "Your marketing is about your customer, not your product."
   },
   {
@@ -244,6 +350,10 @@
   {
     "title": "The Psychology of Money",
     "author": "Morgan Housel",
+    "status": "read"
+  },
+  {
+    "title": "The School of Life - Collected Essays",
     "status": "read"
   },
   {
@@ -280,6 +390,11 @@
     "title": "Walden",
     "author": "Henry David Thoreau",
     "status": "paused"
+  },
+  {
+    "title": "What I Talk About When I Talk About Running",
+    "author": "Haruki Murakami",
+    "status": "read"
   },
   {
     "title": "Zero to One",
