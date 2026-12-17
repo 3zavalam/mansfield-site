@@ -4,9 +4,36 @@
 // with the free-install promo, FAQ, a last CTA, and the other services as cards at the bottom (Webs links to /webs, the portfolio).
 // The previous web-only landing is kept in src/drafts/landing-tries/index-webs.astro; the Mac-scene home in _home-mac.astro.
 import Base from '../layouts/Base.astro';
-import { waLink } from '../consts';
+import { waLink, EMAIL } from '../consts';
 import { plans, features, faq, services, WA_MSG, waPlan } from '../ofertas';
 const wa = waLink(WA_MSG.clinica);
+// Where we sell: used in the hero line, the meta description and the schema's areaServed, so the three never drift.
+const CIUDADES = ['Guadalajara', 'Monterrey', 'Ciudad de México'];
+// Structured data (dic 2026): the business and the FAQ. The questions are mapped from the same `faq` array the page
+// renders below, so Google can never read a different text from the one the visitor sees.
+const SITIO = 'https://getmansfield.com';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITIO}/#mansfield`,
+      name: 'Mansfield',
+      url: SITIO,
+      description: 'Mansfield instala chatbots de WhatsApp para consultorios y clínicas dentales en México: contestan precios, resuelven dudas y agendan citas 24/7.',
+      logo: `${SITIO}/apple-touch-icon.png`,
+      image: `${SITIO}/og-clinicas.png`,
+      areaServed: [{ '@type': 'Country', name: 'México' }, ...CIUDADES.map((name) => ({ '@type': 'City', name }))],
+      // No telephone here on purpose: the WhatsApp number lives in consts.ts and would go stale in two places.
+      contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: EMAIL, areaServed: 'MX', availableLanguage: 'Spanish' },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITIO}/#preguntas`,
+      mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
+  ],
+};
 // Based on a real conversation with the bot (chatbot-clinicas, Haiku, Nov 2026), shortened to 4 bubbles; clinic name and price are the ad's.
 // The bot never shows emotion and says it's an automated assistant. *x* = WhatsApp bold. Optional `botones` (tappable options)
 // and `toca` (the option the patient taps next) are supported if the demo ever shows the booking buttons again.
@@ -22,13 +49,14 @@ const negritas = (t: string) =>
   t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!).replace(/\*([^*]+)\*/g, '<b>$1</b>');
 const waIcon = 'M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z';
 ---
-<Base bare chat="clinica" image="/og-clinicas.png" title="Chatbot de WhatsApp para clínicas dentales" description="Que ningún paciente se quede sin respuesta en WhatsApp. Un chatbot que contesta precios y agenda citas 24/7. Instalación gratis para las primeras 5 clínicas.">
+<Base bare chat="clinica" image="/og-clinicas.png" title="Chatbot de WhatsApp para clínicas dentales" description="Chatbot de WhatsApp para clínicas dentales en Guadalajara, Monterrey y CDMX: contesta precios y agenda citas 24/7. Instalación gratis para las primeras 5.">
   <link slot="head" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <div class="landing">
     <header class="top">
       <a href="/" class="logo">Mansfield<span>.</span></a>
       <nav>
-        <a href="#funciones">Cómo funciona</a>
+        <a href="#funciones">Lo que hace por tu clínica</a>
         <a href="#precios">Precios</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
@@ -40,6 +68,7 @@ const waIcon = 'M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-
         <p class="kicker">Chatbot de WhatsApp</p>
         <h1>Que ningún paciente se quede <em>sin respuesta</em> en WhatsApp.</h1>
         <p class="lead"><b>Respuestas en segundos, 24/7.</b><br />Contesta precios y agenda citas mientras tú atiendes pacientes.</p>
+        <p class="donde">Trabajamos con consultorios dentales en {CIUDADES[0]}, {CIUDADES[1]} y {CIUDADES[2]}.</p>
         <div class="promo">
           <span class="gift" aria-hidden="true">🎁</span>
           <p><b>Instalación gratis</b> para las primeras <b>5 clínicas</b>.<br />Pruébalo 30 días: si no te gusta, no pagas nada.</p>
@@ -184,8 +213,10 @@ const waIcon = 'M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-
   h1 { font-size: clamp(2.4rem, 4.3vw, 4.1rem); line-height: 1.12; letter-spacing: -0.035em; font-weight: 500; margin: 0; }
   /* inline-block: the green box is one piece that never wraps and takes its own height in the line, so it can't cover the line above. */
   h1 em { display: inline-block; white-space: nowrap; font-style: normal; color: #fff; background: #3cc35f; border-radius: 0.18em; padding: 0 0.14em 0.04em; line-height: 1.08; }
-  .lead { font-size: 18px; line-height: 1.6; color: #4a463f; max-width: 30em; margin: 24px 0 26px; }
+  .lead { font-size: 18px; line-height: 1.6; color: #4a463f; max-width: 30em; margin: 24px 0 14px; }
   .lead b { font-size: 22px; font-weight: 500; color: var(--ink); }
+  /* Where we work: a quiet line under the lead, for the reader and for local search. */
+  .donde { font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 30em; margin: 0 0 24px; }
   .promo { display: flex; align-items: center; gap: 14px; max-width: 440px; margin: 0 0 26px; padding: 14px 18px; background: #e8f8ec; border: 1px solid #bfe9cb; border-radius: 16px; }
   .promo p { margin: 0; font-size: 17px; line-height: 1.4; color: #0f5a2c; }
   .promo b { font-weight: 700; }
