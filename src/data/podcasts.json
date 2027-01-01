@@ -1,6 +1,40 @@
 [
   {
     "show": "Acquired",
+    "title": "LEGO",
+    "url": "https://www.acquired.fm/episodes/lego",
+    "date": "2026-12-14",
+    "ideas": [
+      "- make inside contests to put names",
+      "- kids always wants to be like adults",
+      "- focus on the process not the outcome"
+    ],
+    "img": "/img/resources/podcasts/lego.webp"
+  },
+  {
+    "show": "Acquired",
+    "title": "Nike",
+    "url": "https://www.acquired.fm/episodes/nike",
+    "date": "2026-12-14",
+    "ideas": [
+      "- better to have 51% of something than 100% of nothing.",
+      "- market the player not the team"
+    ],
+    "img": "/img/resources/podcasts/nike.webp"
+  },
+  {
+    "show": "Acquired",
+    "title": "Seinfeld",
+    "url": "https://www.acquired.fm/episodes/seinfeld",
+    "date": "2026-12-14",
+    "ideas": [
+      "- trust the creator",
+      "- slow growth = more durable"
+    ],
+    "img": "/img/resources/podcasts/seinfeld.webp"
+  },
+  {
+    "show": "Acquired",
     "title": "Coca-Cola",
     "url": "https://www.acquired.fm/episodes/coca-cola",
     "date": "2026-10-21",

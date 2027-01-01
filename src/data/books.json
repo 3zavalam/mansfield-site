@@ -32,6 +32,11 @@
     "note": "Dyson refuses to accept that everyday things can't be improved; stubbornness is a trait he keeps seeing in great founders."
   },
   {
+    "title": "Around the Moon",
+    "author": "Jules Verne",
+    "status": "paused"
+  },
+  {
     "title": "Around the World in 80 Days",
     "author": "Jules Verne",
     "status": "read"
@@ -101,6 +106,11 @@
     "note": "Titles matter, and so does knowing who you're talking to."
   },
   {
+    "title": "From the Earth to the Moon",
+    "author": "Jules Verne",
+    "status": "read"
+  },
+  {
     "title": "Ghost in the Wires",
     "author": "Kevin Mitnick",
     "status": "read"
@@ -137,6 +147,11 @@
     "author": "Alistair Croll and Benjamin Yoskovitz",
     "status": "paused",
     "note": "Choose the rigth metric"
+  },
+  {
+    "title": "Made in Japan",
+    "author": "Akio Morita",
+    "status": "reading"
   },
   {
     "title": "Mathletics",
@@ -195,7 +210,7 @@
   {
     "title": "Secrets of the Millionaire Mind",
     "author": "T. Harv Eker",
-    "status": "reading"
+    "status": "read"
   },
   {
     "title": "Seeking Wisdom - From Darwin to Munger",
@@ -278,7 +293,7 @@
   {
     "title": "The Concise 33 Strategies of War",
     "author": "Robert Greene",
-    "status": "reading"
+    "status": "read"
   },
   {
     "title": "The Creative Act - A Way of Being",
@@ -303,7 +318,7 @@
   {
     "title": "The Forgotten Highlander",
     "author": "Alistair Urquhart",
-    "status": "reading"
+    "status": "paused"
   },
   {
     "title": "The Great Mental Models, Volume 1",
@@ -385,6 +400,11 @@
     "title": "Very, Very Simple",
     "author": "Joshua Fields Millburn",
     "status": "read"
+  },
+  {
+    "title": "Wabi Sabi",
+    "author": "Beth Kempton",
+    "status": "next"
   },
   {
     "title": "Walden",
